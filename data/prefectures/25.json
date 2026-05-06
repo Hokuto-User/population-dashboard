@@ -1,0 +1,26 @@
+{
+  "prefecture": "滋賀県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "大津市", "type": "市", "population": 342846 },
+    { "name": "草津市", "type": "市", "population": 140895 },
+    { "name": "長浜市", "type": "市", "population": 119427 },
+    { "name": "東近江市", "type": "市", "population": 113978 },
+    { "name": "彦根市", "type": "市", "population": 111727 },
+    { "name": "守山市", "type": "市", "population": 83005 },
+    { "name": "甲賀市", "type": "市", "population": 87000 },
+    { "name": "野洲市", "type": "市", "population": 50567 },
+    { "name": "栗東市", "type": "市", "population": 67682 },
+    { "name": "近江八幡市", "type": "市", "population": 81815 },
+    { "name": "湖南市", "type": "市", "population": 56126 },
+    { "name": "高島市", "type": "市", "population": 46552 },
+    { "name": "米原市", "type": "市", "population": 37948 },
+    { "name": "竜王町", "type": "町", "population": 12774 },
+    { "name": "日野町", "type": "町", "population": 21001 },
+    { "name": "愛荘町", "type": "町", "population": 21283 },
+    { "name": "豊郷町", "type": "町", "population": 7399 },
+    { "name": "甲良町", "type": "町", "population": 6805 },
+    { "name": "多賀町", "type": "町", "population": 7064 }
+  ]
+}

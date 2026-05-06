@@ -1,0 +1,32 @@
+{
+  "prefecture": "京都府",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "京都市", "type": "市", "population": 1463723 },
+    { "name": "宇治市", "type": "市", "population": 181529 },
+    { "name": "亀岡市", "type": "市", "population": 87948 },
+    { "name": "長岡京市", "type": "市", "population": 82295 },
+    { "name": "舞鶴市", "type": "市", "population": 80380 },
+    { "name": "木津川市", "type": "市", "population": 78041 },
+    { "name": "福知山市", "type": "市", "population": 77060 },
+    { "name": "京田辺市", "type": "市", "population": 74990 },
+    { "name": "城陽市", "type": "市", "population": 74105 },
+    { "name": "八幡市", "type": "市", "population": 71189 },
+    { "name": "向日市", "type": "市", "population": 56015 },
+    { "name": "京丹後市", "type": "市", "population": 52765 },
+    { "name": "南丹市", "type": "市", "population": 31050 },
+    { "name": "綾部市", "type": "市", "population": 30552 },
+    { "name": "宮津市", "type": "市", "population": 17699 },
+    { "name": "精華町", "type": "町", "population": 37131 },
+    { "name": "大山崎町", "type": "町", "population": 16254 },
+    { "name": "久御山町", "type": "町", "population": 16041 },
+    { "name": "与謝野町", "type": "町", "population": 20965 },
+    { "name": "井手町", "type": "町", "population": 7900 },
+    { "name": "宇治田原町", "type": "町", "population": 9025 },
+    { "name": "和束町", "type": "町", "population": 4151 },
+    { "name": "笠置町", "type": "町", "population": 1279 },
+    { "name": "南山城村", "type": "村", "population": 2643 },
+    { "name": "伊根町", "type": "町", "population": 1891 }
+  ]
+}

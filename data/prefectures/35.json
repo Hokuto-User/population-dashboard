@@ -1,0 +1,26 @@
+{
+  "prefecture": "山口県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "下関市", "type": "市", "population": 250908 },
+    { "name": "山口市", "type": "市", "population": 195121 },
+    { "name": "周南市", "type": "市", "population": 134005 },
+    { "name": "宇部市", "type": "市", "population": 161992 },
+    { "name": "岩国市", "type": "市", "population": 129792 },
+    { "name": "防府市", "type": "市", "population": 112777 },
+    { "name": "山陽小野田市", "type": "市", "population": 61060 },
+    { "name": "光市", "type": "市", "population": 51072 },
+    { "name": "下松市", "type": "市", "population": 56424 },
+    { "name": "萩市", "type": "市", "population": 43696 },
+    { "name": "長門市", "type": "市", "population": 31703 },
+    { "name": "柳井市", "type": "市", "population": 31010 },
+    { "name": "美祢市", "type": "市", "population": 25696 },
+    { "name": "周防大島町", "type": "町", "population": 14524 },
+    { "name": "和木町", "type": "町", "population": 7104 },
+    { "name": "上関町", "type": "町", "population": 2818 },
+    { "name": "田布施町", "type": "町", "population": 15413 },
+    { "name": "平生町", "type": "町", "population": 12487 },
+    { "name": "阿武町", "type": "町", "population": 3098 }
+  ]
+}

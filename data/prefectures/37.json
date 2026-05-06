@@ -1,0 +1,24 @@
+{
+  "prefecture": "香川県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "高松市", "type": "市", "population": 417648 },
+    { "name": "丸亀市", "type": "市", "population": 109456 },
+    { "name": "三豊市", "type": "市", "population": 62069 },
+    { "name": "観音寺市", "type": "市", "population": 57527 },
+    { "name": "さぬき市", "type": "市", "population": 46607 },
+    { "name": "坂出市", "type": "市", "population": 51018 },
+    { "name": "善通寺市", "type": "市", "population": 30790 },
+    { "name": "東かがわ市", "type": "市", "population": 28424 },
+    { "name": "綾川町", "type": "町", "population": 24042 },
+    { "name": "宇多津町", "type": "町", "population": 19186 },
+    { "name": "多度津町", "type": "町", "population": 22023 },
+    { "name": "三木町", "type": "町", "population": 27218 },
+    { "name": "まんのう町", "type": "町", "population": 18553 },
+    { "name": "琴平町", "type": "町", "population": 8705 },
+    { "name": "小豆島町", "type": "町", "population": 13540 },
+    { "name": "土庄町", "type": "町", "population": 12984 },
+    { "name": "直島町", "type": "町", "population": 3142 }
+  ]
+}

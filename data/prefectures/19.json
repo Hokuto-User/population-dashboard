@@ -1,0 +1,33 @@
+{
+  "prefecture": "山梨県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "甲府市", "type": "市", "population": 186130 },
+    { "name": "甲斐市", "type": "市", "population": 78097 },
+    { "name": "笛吹市", "type": "市", "population": 68082 },
+    { "name": "南アルプス市", "type": "市", "population": 70369 },
+    { "name": "富士吉田市", "type": "市", "population": 46730 },
+    { "name": "北杜市", "type": "市", "population": 44451 },
+    { "name": "山梨市", "type": "市", "population": 32867 },
+    { "name": "中央市", "type": "市", "population": 33139 },
+    { "name": "都留市", "type": "市", "population": 29120 },
+    { "name": "上野原市", "type": "市", "population": 23213 },
+    { "name": "韮崎市", "type": "市", "population": 28621 },
+    { "name": "大月市", "type": "市", "population": 22637 },
+    { "name": "富士河口湖町", "type": "町", "population": 26742 },
+    { "name": "昭和町", "type": "町", "population": 21205 },
+    { "name": "富士川町", "type": "町", "population": 19705 },
+    { "name": "市川三郷町", "type": "町", "population": 14606 },
+    { "name": "身延町", "type": "町", "population": 10750 },
+    { "name": "南部町", "type": "町", "population": 8039 },
+    { "name": "忍野村", "type": "村", "population": 9769 },
+    { "name": "山中湖村", "type": "村", "population": 9762 },
+    { "name": "西桂町", "type": "町", "population": 3808 },
+    { "name": "鳴沢村", "type": "村", "population": 2913 },
+    { "name": "道志村", "type": "村", "population": 1742 },
+    { "name": "早川町", "type": "町", "population": 934 },
+    { "name": "小菅村", "type": "村", "population": 665 },
+    { "name": "丹波山村", "type": "村", "population": 511 }
+  ]
+}

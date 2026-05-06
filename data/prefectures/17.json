@@ -1,0 +1,25 @@
+{
+  "prefecture": "石川県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "金沢市", "type": "市", "population": 462361 },
+    { "name": "白山市", "type": "市", "population": 111581 },
+    { "name": "小松市", "type": "市", "population": 104882 },
+    { "name": "加賀市", "type": "市", "population": 63671 },
+    { "name": "能美市", "type": "市", "population": 48511 },
+    { "name": "野々市市", "type": "市", "population": 57218 },
+    { "name": "七尾市", "type": "市", "population": 52197 },
+    { "name": "羽咋市", "type": "市", "population": 20571 },
+    { "name": "かほく市", "type": "市", "population": 34565 },
+    { "name": "珠洲市", "type": "市", "population": 11510 },
+    { "name": "津幡町", "type": "町", "population": 36924 },
+    { "name": "内灘町", "type": "町", "population": 27059 },
+    { "name": "志賀町", "type": "町", "population": 19756 },
+    { "name": "宝達志水町", "type": "町", "population": 11836 },
+    { "name": "中能登町", "type": "町", "population": 16940 },
+    { "name": "穴水町", "type": "町", "population": 7985 },
+    { "name": "能登町", "type": "町", "population": 15882 },
+    { "name": "川北町", "type": "町", "population": 6305 }
+  ]
+}

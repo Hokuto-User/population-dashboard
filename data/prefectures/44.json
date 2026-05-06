@@ -1,0 +1,25 @@
+{
+  "prefecture": "大分県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "大分市", "type": "市", "population": 478655 },
+    { "name": "別府市", "type": "市", "population": 118728 },
+    { "name": "中津市", "type": "市", "population": 84769 },
+    { "name": "日田市", "type": "市", "population": 63125 },
+    { "name": "佐伯市", "type": "市", "population": 65900 },
+    { "name": "宇佐市", "type": "市", "population": 54182 },
+    { "name": "由布市", "type": "市", "population": 34256 },
+    { "name": "臼杵市", "type": "市", "population": 37020 },
+    { "name": "豊後大野市", "type": "市", "population": 36038 },
+    { "name": "杵築市", "type": "市", "population": 28152 },
+    { "name": "国東市", "type": "市", "population": 28210 },
+    { "name": "竹田市", "type": "市", "population": 20081 },
+    { "name": "豊後高田市", "type": "市", "population": 22072 },
+    { "name": "津久見市", "type": "市", "population": 17143 },
+    { "name": "日出町", "type": "町", "population": 28811 },
+    { "name": "九重町", "type": "町", "population": 9553 },
+    { "name": "玖珠町", "type": "町", "population": 15157 },
+    { "name": "姫島村", "type": "村", "population": 1879 }
+  ]
+}

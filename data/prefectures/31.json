@@ -1,0 +1,26 @@
+{
+  "prefecture": "鳥取県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "鳥取市", "type": "市", "population": 186021 },
+    { "name": "米子市", "type": "市", "population": 148425 },
+    { "name": "倉吉市", "type": "市", "population": 47698 },
+    { "name": "境港市", "type": "市", "population": 33098 },
+    { "name": "岩美町", "type": "町", "population": 10434 },
+    { "name": "若桜町", "type": "町", "population": 2851 },
+    { "name": "智頭町", "type": "町", "population": 6430 },
+    { "name": "八頭町", "type": "町", "population": 17059 },
+    { "name": "三朝町", "type": "町", "population": 6374 },
+    { "name": "湯梨浜町", "type": "町", "population": 16015 },
+    { "name": "琴浦町", "type": "町", "population": 17065 },
+    { "name": "北栄町", "type": "町", "population": 14395 },
+    { "name": "大山町", "type": "町", "population": 15786 },
+    { "name": "南部町", "type": "町", "population": 10461 },
+    { "name": "伯耆町", "type": "町", "population": 11637 },
+    { "name": "日南町", "type": "町", "population": 7428 },
+    { "name": "日野町", "type": "町", "population": 3055 },
+    { "name": "江府町", "type": "町", "population": 3020 },
+    { "name": "日吉津村", "type": "村", "population": 3699 }
+  ]
+}

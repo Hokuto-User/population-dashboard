@@ -1,0 +1,33 @@
+{
+  "prefecture": "岡山県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "岡山市", "type": "市", "population": 724636 },
+    { "name": "倉敷市", "type": "市", "population": 477230 },
+    { "name": "津山市", "type": "市", "population": 97284 },
+    { "name": "総社市", "type": "市", "population": 70680 },
+    { "name": "玉野市", "type": "市", "population": 58226 },
+    { "name": "赤磐市", "type": "市", "population": 44501 },
+    { "name": "笠岡市", "type": "市", "population": 46279 },
+    { "name": "瀬戸内市", "type": "市", "population": 38057 },
+    { "name": "真庭市", "type": "市", "population": 43604 },
+    { "name": "井原市", "type": "市", "population": 38072 },
+    { "name": "新見市", "type": "市", "population": 26750 },
+    { "name": "備前市", "type": "市", "population": 31979 },
+    { "name": "高梁市", "type": "市", "population": 28527 },
+    { "name": "美作市", "type": "市", "population": 26266 },
+    { "name": "浅口市", "type": "市", "population": 33481 },
+    { "name": "早島町", "type": "町", "population": 12563 },
+    { "name": "里庄町", "type": "町", "population": 9981 },
+    { "name": "矢掛町", "type": "町", "population": 13378 },
+    { "name": "鏡野町", "type": "町", "population": 13166 },
+    { "name": "勝央町", "type": "町", "population": 10810 },
+    { "name": "美咲町", "type": "町", "population": 16050 },
+    { "name": "吉備中央町", "type": "町", "population": 10143 },
+    { "name": "奈義町", "type": "町", "population": 5783 },
+    { "name": "久米南町", "type": "町", "population": 4789 },
+    { "name": "新庄村", "type": "村", "population": 913 },
+    { "name": "西粟倉村", "type": "村", "population": 1423 }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "prefecture": "秋田県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "秋田市", "type": "市", "population": 302143 },
+    { "name": "横手市", "type": "市", "population": 85648 },
+    { "name": "大仙市", "type": "市", "population": 76011 },
+    { "name": "能代市", "type": "市", "population": 49756 },
+    { "name": "由利本荘市", "type": "市", "population": 72985 },
+    { "name": "にかほ市", "type": "市", "population": 23724 },
+    { "name": "湯沢市", "type": "市", "population": 41577 },
+    { "name": "大館市", "type": "市", "population": 68609 },
+    { "name": "鹿角市", "type": "市", "population": 28929 },
+    { "name": "北秋田市", "type": "市", "population": 29753 },
+    { "name": "潟上市", "type": "市", "population": 33059 },
+    { "name": "男鹿市", "type": "市", "population": 23853 },
+    { "name": "仙北市", "type": "市", "population": 24032 },
+    { "name": "上小阿仁村", "type": "村", "population": 2062 },
+    { "name": "藤里町", "type": "町", "population": 3138 },
+    { "name": "三種町", "type": "町", "population": 16316 },
+    { "name": "八峰町", "type": "町", "population": 6618 },
+    { "name": "五城目町", "type": "町", "population": 8697 },
+    { "name": "八郎潟町", "type": "町", "population": 5767 },
+    { "name": "井川町", "type": "町", "population": 4219 },
+    { "name": "大潟村", "type": "村", "population": 2618 },
+    { "name": "美郷町", "type": "町", "population": 18501 },
+    { "name": "羽後町", "type": "町", "population": 14932 },
+    { "name": "東成瀬村", "type": "村", "population": 2525 }
+  ]
+}

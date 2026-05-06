@@ -1,0 +1,27 @@
+{
+  "prefecture": "佐賀県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "佐賀市", "type": "市", "population": 232577 },
+    { "name": "唐津市", "type": "市", "population": 116486 },
+    { "name": "鳥栖市", "type": "市", "population": 75012 },
+    { "name": "伊万里市", "type": "市", "population": 54023 },
+    { "name": "武雄市", "type": "市", "population": 48337 },
+    { "name": "小城市", "type": "市", "population": 43804 },
+    { "name": "神埼市", "type": "市", "population": 30467 },
+    { "name": "鹿島市", "type": "市", "population": 27789 },
+    { "name": "嬉野市", "type": "市", "population": 25878 },
+    { "name": "多久市", "type": "市", "population": 18225 },
+    { "name": "みやき町", "type": "町", "population": 24803 },
+    { "name": "基山町", "type": "町", "population": 17551 },
+    { "name": "吉野ヶ里町", "type": "町", "population": 16512 },
+    { "name": "白石町", "type": "町", "population": 21117 },
+    { "name": "有田町", "type": "町", "population": 19265 },
+    { "name": "上峰町", "type": "町", "population": 9454 },
+    { "name": "江北町", "type": "町", "population": 9561 },
+    { "name": "太良町", "type": "町", "population": 8827 },
+    { "name": "大町町", "type": "町", "population": 7284 },
+    { "name": "玄海町", "type": "町", "population": 5613 }
+  ]
+}

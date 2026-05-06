@@ -1,0 +1,27 @@
+{
+  "prefecture": "長崎県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "長崎市", "type": "市", "population": 399125 },
+    { "name": "佐世保市", "type": "市", "population": 241440 },
+    { "name": "諫早市", "type": "市", "population": 130228 },
+    { "name": "大村市", "type": "市", "population": 96701 },
+    { "name": "雲仙市", "type": "市", "population": 41403 },
+    { "name": "南島原市", "type": "市", "population": 43767 },
+    { "name": "五島市", "type": "市", "population": 36097 },
+    { "name": "壱岐市", "type": "市", "population": 26801 },
+    { "name": "対馬市", "type": "市", "population": 28918 },
+    { "name": "西海市", "type": "市", "population": 26479 },
+    { "name": "平戸市", "type": "市", "population": 27082 },
+    { "name": "松浦市", "type": "市", "population": 22115 },
+    { "name": "長与町", "type": "町", "population": 41380 },
+    { "name": "時津町", "type": "町", "population": 30050 },
+    { "name": "波佐見町", "type": "町", "population": 14991 },
+    { "name": "佐々町", "type": "町", "population": 14204 },
+    { "name": "川棚町", "type": "町", "population": 13887 },
+    { "name": "東彼杵町", "type": "町", "population": 7899 },
+    { "name": "新上五島町", "type": "町", "population": 17716 },
+    { "name": "小値賀町", "type": "町", "population": 2337 }
+  ]
+}

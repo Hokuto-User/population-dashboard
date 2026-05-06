@@ -1,0 +1,31 @@
+{
+  "prefecture": "栃木県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "宇都宮市", "type": "市", "population": 519418 },
+    { "name": "小山市", "type": "市", "population": 168078 },
+    { "name": "栃木市", "type": "市", "population": 158612 },
+    { "name": "足利市", "type": "市", "population": 143838 },
+    { "name": "佐野市", "type": "市", "population": 116336 },
+    { "name": "鹿沼市", "type": "市", "population": 95436 },
+    { "name": "日光市", "type": "市", "population": 79062 },
+    { "name": "真岡市", "type": "市", "population": 79616 },
+    { "name": "大田原市", "type": "市", "population": 69895 },
+    { "name": "那須塩原市", "type": "市", "population": 116586 },
+    { "name": "矢板市", "type": "市", "population": 30908 },
+    { "name": "下野市", "type": "市", "population": 60010 },
+    { "name": "那須烏山市", "type": "市", "population": 25174 },
+    { "name": "上三川町", "type": "町", "population": 30218 },
+    { "name": "益子町", "type": "町", "population": 23017 },
+    { "name": "茂木町", "type": "町", "population": 12386 },
+    { "name": "市貝町", "type": "町", "population": 11213 },
+    { "name": "芳賀町", "type": "町", "population": 16843 },
+    { "name": "壬生町", "type": "町", "population": 39367 },
+    { "name": "野木町", "type": "町", "population": 25247 },
+    { "name": "塩谷町", "type": "町", "population": 10956 },
+    { "name": "高根沢町", "type": "町", "population": 28779 },
+    { "name": "那須町", "type": "町", "population": 24291 },
+    { "name": "那珂川町", "type": "町", "population": 13989 }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "prefecture": "愛媛県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "松山市", "type": "市", "population": 505553 },
+    { "name": "今治市", "type": "市", "population": 150453 },
+    { "name": "新居浜市", "type": "市", "population": 114590 },
+    { "name": "西条市", "type": "市", "population": 106507 },
+    { "name": "四国中央市", "type": "市", "population": 80513 },
+    { "name": "宇和島市", "type": "市", "population": 70405 },
+    { "name": "大洲市", "type": "市", "population": 42261 },
+    { "name": "西予市", "type": "市", "population": 35578 },
+    { "name": "伊予市", "type": "市", "population": 35856 },
+    { "name": "八幡浜市", "type": "市", "population": 33039 },
+    { "name": "東温市", "type": "市", "population": 33226 },
+    { "name": "松前町", "type": "町", "population": 29617 },
+    { "name": "砥部町", "type": "町", "population": 21247 },
+    { "name": "内子町", "type": "町", "population": 16049 },
+    { "name": "久万高原町", "type": "町", "population": 7906 },
+    { "name": "伊方町", "type": "町", "population": 8897 },
+    { "name": "愛南町", "type": "町", "population": 18931 },
+    { "name": "鬼北町", "type": "町", "population": 10000 },
+    { "name": "松野町", "type": "町", "population": 4002 },
+    { "name": "上島町", "type": "町", "population": 6840 }
+  ]
+}

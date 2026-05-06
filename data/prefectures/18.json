@@ -1,0 +1,24 @@
+{
+  "prefecture": "福井県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "福井市", "type": "市", "population": 257459 },
+    { "name": "坂井市", "type": "市", "population": 88606 },
+    { "name": "越前市", "type": "市", "population": 80590 },
+    { "name": "鯖江市", "type": "市", "population": 67509 },
+    { "name": "敦賀市", "type": "市", "population": 63981 },
+    { "name": "あわら市", "type": "市", "population": 29498 },
+    { "name": "大野市", "type": "市", "population": 28996 },
+    { "name": "勝山市", "type": "市", "population": 21703 },
+    { "name": "小浜市", "type": "市", "population": 28007 },
+    { "name": "永平寺町", "type": "町", "population": 19183 },
+    { "name": "越前町", "type": "町", "population": 23140 },
+    { "name": "南越前町", "type": "町", "population": 11109 },
+    { "name": "池田町", "type": "町", "population": 2616 },
+    { "name": "若狭町", "type": "町", "population": 13997 },
+    { "name": "高浜町", "type": "町", "population": 9750 },
+    { "name": "おおい町", "type": "町", "population": 7980 },
+    { "name": "美浜町", "type": "町", "population": 10226 }
+  ]
+}

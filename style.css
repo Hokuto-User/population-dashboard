@@ -1,0 +1,370 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  background-color: #f0f4f8;
+  color: #2d3748;
+  min-height: 100vh;
+}
+
+/* ヘッダー */
+header {
+  background: linear-gradient(135deg, #1a365d, #2b6cb0);
+  color: white;
+  padding: 16px 24px;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+header .subtitle {
+  margin-top: 2px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* 2カラムレイアウト */
+.app-layout {
+  display: flex;
+  min-height: calc(100vh - 60px - 40px);
+}
+
+/* 左サイドバー：地図 */
+.sidebar {
+  width: 420px;
+  min-width: 380px;
+  background: white;
+  border-right: 1px solid #e2e8f0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  align-self: flex-start;
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #4a5568;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sidebar select {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: white;
+  cursor: pointer;
+}
+
+.sidebar select:focus {
+  outline: none;
+  border-color: #2b6cb0;
+}
+
+/* 地図コンテナ */
+#map-container {
+  flex: 1;
+  position: relative;
+  min-height: 300px;
+}
+
+#map-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: #a0aec0;
+}
+
+#map-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* 都道府県パス */
+.pref-path {
+  fill: #bee3f8;
+  stroke: white;
+  stroke-width: 0.5;
+  cursor: pointer;
+  transition: fill 0.15s;
+}
+
+.pref-path:hover {
+  fill: #63b3ed;
+}
+
+.pref-path.selected {
+  fill: #2b6cb0;
+  stroke: white;
+  stroke-width: 1;
+}
+
+.map-hint {
+  font-size: 0.75rem;
+  color: #a0aec0;
+  text-align: center;
+}
+
+/* 右：メインコンテンツ */
+.main-content {
+  flex: 1;
+  overflow: auto;
+  padding: 24px;
+}
+
+/* プレースホルダー */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+}
+
+.placeholder-inner {
+  text-align: center;
+  color: #a0aec0;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+.placeholder-inner p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ダッシュボードタイトル */
+.dashboard-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a365d;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #2b6cb0;
+}
+
+/* サマリーカード */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  color: #718096;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2b6cb0;
+}
+
+/* コントロール */
+.controls {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.control-group label {
+  font-size: 0.85rem;
+  color: #4a5568;
+  white-space: nowrap;
+}
+
+.control-group select {
+  padding: 5px 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  background: white;
+  cursor: pointer;
+}
+
+.control-group select:focus {
+  outline: none;
+  border-color: #2b6cb0;
+}
+
+/* グラフセクション */
+.chart-section {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.chart-section h2 {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.chart-wrapper {
+  position: relative;
+  height: 380px;
+}
+
+.pie-wrapper {
+  position: relative;
+  height: 260px;
+  display: flex;
+  justify-content: center;
+}
+
+/* テーブル */
+.table-section {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+.table-section h2 {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+thead th {
+  background: #edf2f7;
+  padding: 9px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #4a5568;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background: #f7fafc;
+}
+
+tbody tr:hover {
+  background: #ebf8ff;
+}
+
+tbody td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-市 { background: #bee3f8; color: #2c5282; }
+.badge-区 { background: #e9d8fd; color: #44337a; }
+.badge-町 { background: #c6f6d5; color: #22543d; }
+.badge-村 { background: #feebc8; color: #7b341e; }
+
+.share-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.share-bar-inner {
+  height: 7px;
+  background: #2b6cb0;
+  border-radius: 4px;
+  min-width: 2px;
+}
+
+.share-text {
+  font-size: 0.78rem;
+  color: #718096;
+  white-space: nowrap;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 12px 24px;
+  font-size: 0.78rem;
+  color: #a0aec0;
+  background: white;
+  border-top: 1px solid #e2e8f0;
+  line-height: 1.6;
+}
+
+footer a {
+  color: #2b6cb0;
+  text-decoration: underline;
+}
+
+/* レスポンシブ */
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  #map-container {
+    min-height: 200px;
+  }
+}

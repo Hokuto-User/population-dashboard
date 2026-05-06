@@ -1,0 +1,21 @@
+{
+  "prefecture": "富山県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "富山市", "type": "市", "population": 411511 },
+    { "name": "高岡市", "type": "市", "population": 167643 },
+    { "name": "射水市", "type": "市", "population": 92701 },
+    { "name": "砺波市", "type": "市", "population": 48426 },
+    { "name": "黒部市", "type": "市", "population": 39776 },
+    { "name": "魚津市", "type": "市", "population": 40285 },
+    { "name": "氷見市", "type": "市", "population": 44005 },
+    { "name": "南砺市", "type": "市", "population": 46919 },
+    { "name": "小矢部市", "type": "市", "population": 27898 },
+    { "name": "滑川市", "type": "市", "population": 31783 },
+    { "name": "立山町", "type": "町", "population": 24173 },
+    { "name": "上市町", "type": "町", "population": 20023 },
+    { "name": "入善町", "type": "町", "population": 23543 },
+    { "name": "朝日町", "type": "町", "population": 11247 }
+  ]
+}

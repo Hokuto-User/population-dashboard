@@ -1,0 +1,29 @@
+{
+  "prefecture": "広島県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "広島市", "type": "市", "population": 1201422 },
+    { "name": "福山市", "type": "市", "population": 465811 },
+    { "name": "呉市", "type": "市", "population": 209594 },
+    { "name": "東広島市", "type": "市", "population": 198610 },
+    { "name": "尾道市", "type": "市", "population": 135480 },
+    { "name": "廿日市市", "type": "市", "population": 120129 },
+    { "name": "三原市", "type": "市", "population": 90209 },
+    { "name": "三次市", "type": "市", "population": 50254 },
+    { "name": "大竹市", "type": "市", "population": 27084 },
+    { "name": "庄原市", "type": "市", "population": 33015 },
+    { "name": "安芸高田市", "type": "市", "population": 27017 },
+    { "name": "江田島市", "type": "市", "population": 23197 },
+    { "name": "府中市", "type": "市", "population": 36028 },
+    { "name": "府中町", "type": "町", "population": 52037 },
+    { "name": "海田町", "type": "町", "population": 32068 },
+    { "name": "熊野町", "type": "町", "population": 24183 },
+    { "name": "坂町", "type": "町", "population": 12571 },
+    { "name": "安芸太田町", "type": "町", "population": 5876 },
+    { "name": "北広島町", "type": "町", "population": 19046 },
+    { "name": "大崎上島町", "type": "町", "population": 7234 },
+    { "name": "世羅町", "type": "町", "population": 16130 },
+    { "name": "神石高原町", "type": "町", "population": 8561 }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "prefecture": "徳島県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "徳島市", "type": "市", "population": 249228 },
+    { "name": "鳴門市", "type": "市", "population": 55175 },
+    { "name": "阿南市", "type": "市", "population": 71111 },
+    { "name": "吉野川市", "type": "市", "population": 39611 },
+    { "name": "小松島市", "type": "市", "population": 36178 },
+    { "name": "阿波市", "type": "市", "population": 32699 },
+    { "name": "美馬市", "type": "市", "population": 28395 },
+    { "name": "三好市", "type": "市", "population": 24155 },
+    { "name": "藍住町", "type": "町", "population": 35116 },
+    { "name": "石井町", "type": "町", "population": 26042 },
+    { "name": "北島町", "type": "町", "population": 22756 },
+    { "name": "松茂町", "type": "町", "population": 14860 },
+    { "name": "板野町", "type": "町", "population": 14104 },
+    { "name": "上板町", "type": "町", "population": 11505 },
+    { "name": "東みよし町", "type": "町", "population": 14285 },
+    { "name": "つるぎ町", "type": "町", "population": 8673 },
+    { "name": "那賀町", "type": "町", "population": 8530 },
+    { "name": "海陽町", "type": "町", "population": 8817 },
+    { "name": "美波町", "type": "町", "population": 6638 },
+    { "name": "牟岐町", "type": "町", "population": 4576 },
+    { "name": "勝浦町", "type": "町", "population": 5118 },
+    { "name": "上勝町", "type": "町", "population": 1382 },
+    { "name": "佐那河内村", "type": "村", "population": 2337 },
+    { "name": "神山町", "type": "町", "population": 5004 }
+  ]
+}

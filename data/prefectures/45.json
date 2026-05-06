@@ -1,0 +1,33 @@
+{
+  "prefecture": "宮崎県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "宮崎市", "type": "市", "population": 398215 },
+    { "name": "都城市", "type": "市", "population": 161285 },
+    { "name": "延岡市", "type": "市", "population": 118464 },
+    { "name": "日向市", "type": "市", "population": 59264 },
+    { "name": "日南市", "type": "市", "population": 51076 },
+    { "name": "小林市", "type": "市", "population": 42891 },
+    { "name": "西都市", "type": "市", "population": 29268 },
+    { "name": "えびの市", "type": "市", "population": 18318 },
+    { "name": "串間市", "type": "市", "population": 17001 },
+    { "name": "三股町", "type": "町", "population": 26049 },
+    { "name": "国富町", "type": "町", "population": 19893 },
+    { "name": "新富町", "type": "町", "population": 16655 },
+    { "name": "高鍋町", "type": "町", "population": 19898 },
+    { "name": "川南町", "type": "町", "population": 15340 },
+    { "name": "門川町", "type": "町", "population": 18040 },
+    { "name": "都農町", "type": "町", "population": 9816 },
+    { "name": "木城町", "type": "町", "population": 4949 },
+    { "name": "高千穂町", "type": "町", "population": 11905 },
+    { "name": "綾町", "type": "町", "population": 7386 },
+    { "name": "高原町", "type": "町", "population": 7474 },
+    { "name": "美郷町", "type": "町", "population": 5949 },
+    { "name": "日之影町", "type": "町", "population": 3377 },
+    { "name": "五ヶ瀬町", "type": "町", "population": 3648 },
+    { "name": "諸塚村", "type": "村", "population": 1531 },
+    { "name": "椎葉村", "type": "村", "population": 2612 },
+    { "name": "西米良村", "type": "村", "population": 1001 }
+  ]
+}

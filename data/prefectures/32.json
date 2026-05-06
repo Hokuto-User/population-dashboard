@@ -1,0 +1,26 @@
+{
+  "prefecture": "島根県",
+  "year": 2020,
+  "source": "令和2年国勢調査",
+  "municipalities": [
+    { "name": "松江市", "type": "市", "population": 204786 },
+    { "name": "出雲市", "type": "市", "population": 177752 },
+    { "name": "浜田市", "type": "市", "population": 55781 },
+    { "name": "益田市", "type": "市", "population": 44816 },
+    { "name": "安来市", "type": "市", "population": 38252 },
+    { "name": "雲南市", "type": "市", "population": 37986 },
+    { "name": "大田市", "type": "市", "population": 32090 },
+    { "name": "江津市", "type": "市", "population": 21981 },
+    { "name": "奥出雲町", "type": "町", "population": 11611 },
+    { "name": "飯南町", "type": "町", "population": 4842 },
+    { "name": "川本町", "type": "町", "population": 3132 },
+    { "name": "美郷町", "type": "町", "population": 4581 },
+    { "name": "邑南町", "type": "町", "population": 10155 },
+    { "name": "津和野町", "type": "町", "population": 7327 },
+    { "name": "吉賀町", "type": "町", "population": 6310 },
+    { "name": "隠岐の島町", "type": "町", "population": 13227 },
+    { "name": "海士町", "type": "町", "population": 2279 },
+    { "name": "西ノ島町", "type": "町", "population": 2816 },
+    { "name": "知夫村", "type": "村", "population": 634 }
+  ]
+}
