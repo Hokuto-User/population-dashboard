@@ -355,16 +355,27 @@ footer a {
 }
 
 /* レスポンシブ */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .app-layout {
     flex-direction: column;
   }
   .sidebar {
     width: 100%;
+    min-width: 0;
     border-right: none;
     border-bottom: 1px solid #e2e8f0;
+    position: static;
+    height: auto;
+    overflow-y: visible;
   }
   #map-container {
-    min-height: 200px;
+    min-height: 0;
+    max-height: 320px;
+  }
+  #map-svg {
+    max-height: 320px;
+  }
+  .main-content {
+    overflow: visible;
   }
 }
